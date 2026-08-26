@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /echo
+Allow: /
+
+# ECHO_MODE=listen
+# disallowed does not mean gone
+# found=robots
