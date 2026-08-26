@@ -1,0 +1,93 @@
+:root {
+  --bg: #070807;
+  --fg: #7cff6b;
+  --dim: #3d7a36;
+  --warn: #c6ff4a;
+  --mute: #1b3318;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  min-height: 100%;
+}
+
+body {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.08) 0px,
+    rgba(0, 0, 0, 0.08) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+a {
+  color: var(--warn);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+}
+
+.blink {
+  display: inline-block;
+  width: 10px;
+  height: 18px;
+  background: var(--fg);
+  margin-left: 4px;
+  animation: blink 1.1s steps(1) infinite;
+  vertical-align: -2px;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.dim {
+  color: var(--dim);
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.55;
+  font-size: 14px;
+}
+
+.card-frame {
+  margin-top: 28px;
+  border: 1px solid var(--mute);
+  padding: 8px;
+}
+
+.card-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
